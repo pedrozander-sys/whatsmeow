@@ -1,6 +1,6 @@
 {
   "extraKnownMarketplaces": {
-    "teamcopa": { "source": { "source": "github", "repo": "pedrozander-sys/Teamcopa" } }
+    "claude-mods": { "source": { "source": "github", "repo": "pedrozander-sys/claude-mods" } }
   },
-  "enabledPlugins": { "consumo-creditos@teamcopa": true }
+  "enabledPlugins": { "consumo-creditos@claude-mods": true }
 }
