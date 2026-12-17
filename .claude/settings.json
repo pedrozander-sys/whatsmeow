@@ -1,6 +1,6 @@
 {
   "extraKnownMarketplaces": {
-    "claude-mods": { "source": { "source": "github", "repo": "pedrozander-sys/claude-mods" } }
+    "claude-mods": { "source": { "source": "github", "repo": "pedroz-sudo/claude-mods" } }
   },
   "enabledPlugins": { "consumo-creditos@claude-mods": true }
 }
